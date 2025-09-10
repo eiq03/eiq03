@@ -9,7 +9,7 @@
 
 <br>
 
-<img src="https://github.com/eiq03/Henrique-Granella-Nascimento/blob/main/Steam%20Workshop__Anime%20Snow%20on%20a%20pink%20sunset%20_%20Enhanced%20Version%20%5BAnimated%5D.gif" height="180" />
+<img src="https://github.com/eiq03/eiq03/blob/main/Steam%20Workshop__Anime%20Snow%20on%20a%20pink%20sunset%20_%20Enhanced%20Version%20%5BAnimated%5D.gif" height="180" />
 
 <br><br>
 
